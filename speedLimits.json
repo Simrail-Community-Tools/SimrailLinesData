@@ -1,0 +1,85 @@
+[
+    {
+        "Line":"4",
+        "Tracks": [
+            {
+                "Track": "Right",
+                "Directions": [
+                    {
+                        "Direction": "+",
+                        "SpeedLimits": [
+                            {
+                                "Milepost": 1.8,
+                                "Speed": 200
+                            },
+                            {
+                                "Milepost": 78.5,
+                                "Speed": 160
+                            },
+                            {
+                                "Milepost": 80,
+                                "Speed": 120
+                            }
+                        ]
+                    },
+                    {
+                        "Direction": "-",
+                        "SpeedLimits": [
+                            {
+                                "Milepost": 1.8,
+                                "Speed": 160
+                            },
+                            {
+                                "Milepost": 78.5,
+                                "Speed": 200
+                            },
+                            {
+                                "Milepost": 80,
+                                "Speed": 160
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Track": "Left",
+                "Directions": [
+                    {
+                        "Direction": "+",
+                        "SpeedLimits": [
+                            {
+                                "Milepost": 1.8,
+                                "Speed": 200
+                            },
+                            {
+                                "Milepost": 78.5,
+                                "Speed": 160
+                            },
+                            {
+                                "Milepost": 80,
+                                "Speed": 120
+                            }
+                        ]
+                    },
+                    {
+                        "Direction": "-",
+                        "SpeedLimits": [
+                            {
+                                "Milepost": 1.8,
+                                "Speed": 160
+                            },
+                            {
+                                "Milepost": 78.5,
+                                "Speed": 200
+                            },
+                            {
+                                "Milepost": 80,
+                                "Speed": 160
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
